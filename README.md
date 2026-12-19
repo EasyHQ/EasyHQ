@@ -18,7 +18,7 @@
 | **Secure self-hosted cloud** | A Nextcloud deployment with real-time analytics and BunkerWeb for monitoring and security, containerized with Docker and protected with HTTPS and Cloudflare. |
 | **SSH honeypot** | A Cowrie deployment on Raspberry Pi to collect and analyze SSH intrusion attempts and generate alerts. |
 | **Network monitoring** | A home-network monitoring system for suspicious connections, centralized events, and security alerts. |
-| **Irrigation leak detection** | An IoT sensor-network concept for probabilistic leak detection and localization; patent filed with OMPIC. |
+| **PATENTED Irrigation leak detection** | An IoT sensor-network concept for probabilistic leak detection and localization; patent filed with OMPIC. |
 | **LifeVault** | A Java Android application for storing sensitive information with encryption mechanisms. |
 | **Streaming platform** | A Vue.js and Node.js web application with external API integration. |
 
