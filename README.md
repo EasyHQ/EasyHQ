@@ -2,8 +2,6 @@
   <img src="./banner.jpg" alt="Black and white pixel art of two hands reaching toward each other" width="100%" />
 </div>
 
-<sub>Banner image: <a href="https://www.pinterest.com/pin/597641813097688004/">original Pin</a>.</sub>
-
 <p align="left">
   <a href="https://github.com/EasyHQ"><img src="https://komarev.com/ghpvc/?username=EasyHQ&style=for-the-badge&color=22c55e&label=Profile+Views" alt="Profile views" /></a>
   <a href="https://www.linkedin.com/in/achraf-bouhamidi-358b7a425/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
