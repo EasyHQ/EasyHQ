@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Achraf Bouhamidi — Cybersecurity and secure systems</title>
+  <desc id="desc">Dark terminal-inspired banner with green accents and a shield motif.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111e22"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#38b982" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <rect x="34" y="34" width="1132" height="272" rx="13" fill="#0d1117" fill-opacity=".78" stroke="#2a5242"/>
+  <circle cx="62" cy="58" r="5" fill="#fa6b6b"/><circle cx="81" cy="58" r="5" fill="#e8c66a"/><circle cx="100" cy="58" r="5" fill="#55c77f"/>
+  <text x="62" y="112" fill="#56d69a" font-family="Consolas,monospace" font-size="16">easyhq@security:~$ whoami</text>
+  <text x="62" y="180" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="1">ACHRAF BOUHAMIDI</text>
+  <text x="64" y="221" fill="#a8b9bd" font-family="Consolas,monospace" font-size="21">Cybersecurity  /  DevOps  /  Secure Systems</text>
+  <rect x="63" y="246" width="547" height="2" fill="#36c982"/>
+  <text x="64" y="276" fill="#56d69a" font-family="Consolas,monospace" font-size="15">Building, monitoring and securing systems that matter_</text>
+  <path d="M1007 98l79 30v53c0 50-29 86-79 108-50-22-79-58-79-108v-53z" fill="#113526" stroke="#50d798" stroke-width="3"/>
+  <path d="M970 182l26 26 48-54" fill="none" stroke="#70e4ac" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
