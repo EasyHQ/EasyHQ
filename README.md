@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/achraf-bouhamidi-358b7a425/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-### Hi, I'm Achraf Bouhamidi 👋
+### Hi, I'm Achraf Bouhamidi 
 
 **Cybersecurity researcher focused on digital forensics and red teaming**, with a background in software engineering. I build security labs, investigate attacker behavior, and engineer systems with security in mind.
 
